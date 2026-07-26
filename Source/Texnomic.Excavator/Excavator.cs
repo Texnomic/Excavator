@@ -8,8 +8,8 @@ public abstract class Excavator<TTransformer, TLoader, TExcavatorOptions>(
 {
     private readonly Dictionary<string, Task> Threads = [];
     private readonly CancellationTokenSource CancellationTokenSource = new();
-    private readonly Channel<TTransformer> TransformerQueue = Channel.CreateBounded<TTransformer>(Options.Value.TransformerQueueCapacity);
-    private readonly Channel<TLoader> LoaderQueue = Channel.CreateBounded<TLoader>(Options.Value.LoaderQueueCapacity);
+    protected readonly Channel<TTransformer> TransformerQueue = Channel.CreateBounded<TTransformer>(Options.Value.TransformerQueueCapacity);
+    protected readonly Channel<TLoader> LoaderQueue = Channel.CreateBounded<TLoader>(Options.Value.LoaderQueueCapacity);
 
     public virtual async Task StartAsync(CancellationToken CancellationToken)
     {
