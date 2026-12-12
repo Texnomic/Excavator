@@ -2,7 +2,7 @@
 
   <!-- ====== Language / compiler ====== -->
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -35,13 +35,13 @@
     <Company>Texnomic</Company>
     <Copyright>Copyright © Texnomic $([System.DateTime]::UtcNow.Year)</Copyright>
     <Product>Texnomic.Excavator</Product>
-    <Description>.NET 10 ETL host scaffolding for high-throughput data pipelines. Excavator&lt;TTransformer, TLoader&gt; wires Extract → Transform → Load stages over bounded Channels with parallel workers, structured Serilog logging, and IHostedService lifecycle.</Description>
+    <Description>.NET 11 ETL host scaffolding for high-throughput data pipelines. Excavator&lt;TTransformer, TLoader&gt; wires Extract → Transform → Load stages over bounded Channels with parallel workers, structured Serilog logging, and IHostedService lifecycle.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/texnomic/Excavator</PackageProjectUrl>
     <RepositoryUrl>https://github.com/texnomic/Excavator</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-    <PackageTags>etl;pipeline;channels;dataflow;hosted-service;serilog;blockchain;extract-transform-load;background-service;net10</PackageTags>
+    <PackageTags>etl;pipeline;channels;dataflow;hosted-service;serilog;blockchain;extract-transform-load;background-service;net11</PackageTags>
     <IsPackable>true</IsPackable>
     <PackageOutputPath>$(MSBuildThisFileDirectory)artifacts</PackageOutputPath>
   </PropertyGroup>

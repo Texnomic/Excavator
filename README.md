@@ -3,9 +3,9 @@
 [![NuGet](https://img.shields.io/nuget/v/Texnomic.Excavator.svg)](https://www.nuget.org/packages/Texnomic.Excavator/)
 [![Downloads](https://img.shields.io/nuget/dt/Texnomic.Excavator.svg)](https://www.nuget.org/packages/Texnomic.Excavator/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![.NET 11](https://img.shields.io/badge/.NET-11.0-512BD4.svg)](https://dotnet.microsoft.com/)
 
-.NET 10 ETL host scaffolding for high-throughput data pipelines. `Excavator<TTransformer, TLoader>` wires Extract → Transform → Load stages over bounded `System.Threading.Channels`, runs the Transform and Load stages in parallel across all CPU cores, logs every stage transition through Serilog, and slots into any `IHostedService` host so lifecycle (start/stop/cancellation) is handled for you.
+.NET 11 ETL host scaffolding for high-throughput data pipelines. `Excavator<TTransformer, TLoader>` wires Extract → Transform → Load stages over bounded `System.Threading.Channels`, runs the Transform and Load stages in parallel across all CPU cores, logs every stage transition through Serilog, and slots into any `IHostedService` host so lifecycle (start/stop/cancellation) is handled for you.
 
 ## Installation
 
